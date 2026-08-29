@@ -13,10 +13,10 @@
         <span class="brand-mark">Hg</span>
         <span>水银学会</span>
       </a>
-      <nav class="nav" aria-label="主导航">
-        <a href="#method">怎么学</a>
-        <a href="#scenarios">适合谁</a>
-        <a href="#cases">落地案例</a>
+      <nav class="nav" aria-label="主导航" role="tablist">
+        <button class="nav-tab active" data-view="core" type="button" role="tab" aria-selected="true">核心内容</button>
+        <button class="nav-tab" data-view="method" type="button" role="tab" aria-selected="false">如何实现</button>
+        <button class="nav-tab" data-view="cases" type="button" role="tab" aria-selected="false">案例成果</button>
       </nav>
       <a class="nav-cta" href="mailto:1850943695@qq.com">联系水银学会 <span>↗</span></a>
     </header>
@@ -27,74 +27,55 @@
           <p class="eyebrow">AI 实战教学 · 水银学会</p>
           <h1>从一个问题开始，<em>做出能用的 AI。</em></h1>
           <p class="hero-lede">水银学会不教工具清单。我们从你的真实需求出发，带你在最短时间做出一个能落地的产品。</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="mailto:1850943695@qq.com">联系老师聊聊 <span>↗</span></a>
-            <a class="text-link" href="#method">看看怎么落地 <span>↓</span></a>
-          </div>
           <div class="hero-proof">
             <span class="proof-line"></span>
             <span>一对一 / 同需求小组 / 企业赋能</span>
           </div>
         </div>
-
-        <div class="hero-visual reveal reveal-delay">
-          <div class="visual-topline"><span>需求诊断器</span><span class="status"><i></i>可开始</span></div>
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="visual-center">
-            <span class="center-kicker">你的工作里</span>
-            <strong>哪一件事<br />最该先交给 AI？</strong>
-            <span class="center-hint">先找到重复，再开始创造</span>
-          </div>
-          <div class="floating-note note-one"><span>01</span> 重复录入</div>
-          <div class="floating-note note-two"><span>02</span> 信息筛选</div>
-          <div class="floating-note note-three"><span>03</span> 内容生产</div>
-          <div class="visual-footer"><span>从需求到产品</span><span>通常只差一次正确拆解</span></div>
-        </div>
       </section>
 
-      <section class="manifesto section-wrap" id="method">
-        <div class="section-label">先理解方法</div>
+      <section class="manifesto section-wrap content-section view-core active" id="core">
+        <div class="section-label">核心内容</div>
         <div class="manifesto-copy">
-          <h2>学习的终点，<br /><em>是做出结果。</em></h2>
-          <p>同一套方法，可以迁移到不同的大模型和不同的工作场景。</p>
+          <h2>不从工具开始，<br /><em>从需求开始。</em></h2>
+          <p>水银学会教的是一套可迁移的 AI 产品能力，适用于工作、内容和真实生活场景。</p>
         </div>
         <div class="principles">
-          <div class="principle"><span>01</span><h3>先找需求</h3><p>明确你到底要节省什么时间，解决什么问题。</p></div>
-          <div class="principle"><span>02</span><h3>再选工具</h3><p>工具只是手段，方法可以迁移到任何大模型。</p></div>
-          <div class="principle"><span>03</span><h3>做出成品</h3><p>用最短路径完成一个足够满足需求的产品。</p></div>
+          <div class="principle"><span>01</span><h3>职场效率</h3><p>把重复录入、筛选、整理、公文工作变成 AI 工作流。</p></div>
+          <div class="principle"><span>02</span><h3>内容研究</h3><p>用抖音和小红书调研、创作、发布、复盘一条线提高产出。</p></div>
+          <div class="principle"><span>03</span><h3>大学生实战</h3><p>从求职和生活需求出发，做出能展示的真实作品。</p></div>
         </div>
       </section>
 
-      <section class="pathways section-wrap" id="scenarios">
-        <div class="pathways-heading"><div class="section-label">第 1 步 · 选择入口</div><h2>先说清楚，<br /><em>你想改变什么。</em></h2><p>不按工具分类，按你的需求开始。</p></div>
+      <section class="pathways section-wrap content-section view-method" id="method">
+        <div class="pathways-heading"><div class="section-label">如何实现</div><h2>先说清楚，<br /><em>再做出产品。</em></h2><p>不按工具分类，按需求拆解成结果。</p></div>
         <div class="pathway-list">
           <button class="pathway active" data-panel="work" type="button"><span class="pathway-num">01</span><span><strong>我想提高工作效率</strong><small>白领 · 人事 · 客服 · 行政 · 运营</small></span><span class="arrow">↗</span></button>
           <button class="pathway" data-panel="student" type="button"><span class="pathway-num">02</span><span><strong>我是大学生</strong><small>求职 · 技能学习 · 生活化 AI</small></span><span class="arrow">↗</span></button>
           <button class="pathway" data-panel="business" type="button"><span class="pathway-num">03</span><span><strong>我想给团队定制 AI</strong><small>流程改造 · 内训 · 长期咨询</small></span><span class="arrow">↗</span></button>
         </div>
         <div class="pathway-detail" id="pathway-detail">
-          <span class="detail-kicker">你可能会做出</span>
+          <span class="detail-kicker">你会得到的</span>
           <h3>招聘筛选工具</h3>
           <p>把岗位要求、简历信息和筛选标准放进同一条流程，减少重复阅读和手工整理。</p>
           <div class="detail-tags"><span>简历解析</span><span>规则匹配</span><span>结果报表</span></div>
         </div>
       </section>
 
-      <section class="products section-wrap">
+      <section class="products section-wrap content-section view-core active">
         <div class="section-label">第 2 步 · 选择成果</div>
         <h2 class="products-title">你最后会带走什么？</h2>
         <div class="product-grid">
-          <article class="product product-large"><span class="product-index">A / 工作流</span><h3>把每天重复的流程，交给 AI 跑。</h3><p>从全网数据抓取、信息分析，到按平台规则优化作品，逐步替代低价值的人工重复。</p><a href="#start">了解工作流教学 ↗</a><div class="product-graphic graphic-flow"><i></i><i></i><i></i><span>需求</span><span>分析</span><span>交付</span></div></article>
-          <article class="product"><span class="product-index">B / 知识系统</span><h3>个人知识库</h3><p>把散落的信息，变成真正能调用的第二大脑。</p><a href="#start">从我的资料开始 ↗</a><div class="mini-graphic graphic-knowledge">知<br />识<br />可<br />复<br />用</div></article>
-          <article class="product accent-product"><span class="product-index">C / 从 0 到 1</span><h3>大学生本地生活网页</h3><p>共创学校周边衣食住行娱乐地图，让技能学习直接变成作品集。</p><a href="#start">看看共创方式 ↗</a><div class="map-graphic"><span class="map-pin">✦</span><span class="map-road road-a"></span><span class="map-road road-b"></span></div></article>
-          <article class="product"><span class="product-index">D / 企业赋能</span><h3>定制 AI 产品</h3><p>招聘筛选、数据报表、公文辅助，以及与你的业务真正相连的工具。</p><a href="#start">预约企业咨询 ↗</a><div class="mini-graphic graphic-bars"><i></i><i></i><i></i><i></i></div></article>
+          <article class="product product-large"><span class="product-index">A / 工作流</span><h3>把每天重复的流程，交给 AI 跑。</h3><p>从全网数据抓取、信息分析，到按平台规则优化作品，逐步替代低价值的人工重复。</p><a href="#start">了解工作流教学 ↗</a><div class="product-icon workflow-icon" aria-hidden="true"><span>需求</span><i>→</i><span>分析</span><i>→</i><span>交付</span></div></article>
+          <article class="product"><span class="product-index">B / 知识系统</span><h3>个人知识库</h3><p>把散落的信息，变成真正能调用的第二大脑。</p><a href="#start">从我的资料开始 ↗</a><div class="product-icon knowledge-icon" aria-hidden="true"><i></i><i></i><i></i><span>可调用</span></div></article>
+          <article class="product accent-product"><span class="product-index">C / 从 0 到 1</span><h3>大学生本地生活网页</h3><p>共创学校周边衣食住行娱乐地图，让技能学习直接变成作品集。</p><a href="#start">看看共创方式 ↗</a><div class="product-icon map-icon" aria-hidden="true"><span class="map-pin">+</span><span class="map-road road-a"></span><span class="map-road road-b"></span></div></article>
+          <article class="product enterprise-product"><span class="product-index">D / 企业赋能</span><h3>定制 AI 产品</h3><p>招聘筛选、数据报表、公文辅助，以及与你的业务真正相连的工具。</p><a href="#start">预约企业咨询 ↗</a><div class="product-icon bars-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><span>输出</span></div></article>
         </div>
       </section>
 
-      <section class="case-study section-wrap" id="cases">
-        <div class="case-intro"><div class="section-label">第 3 步 · 看结果</div><h2>学完以后，<br /><em>它真的开始工作。</em></h2><p>每一次学习，都留下一个能使用、能迭代的作品。</p></div>
-        <div class="case-card"><div class="case-card-head"><span>CASE / 01</span><span>企业效率改造</span></div><h3>从人工筛选，<br />到一套可复用的招聘流程。</h3><div class="case-flow"><div><small>原来</small><strong>人工打开、阅读、记录</strong></div><span>→</span><div><small>现在</small><strong>AI 初筛、归类、生成报表</strong></div></div><div class="case-card-foot"><span>案例细节可在咨询中了解</span><a href="#start">获取方案 ↗</a></div></div>
+      <section class="case-study section-wrap content-section view-cases" id="cases">
+        <div class="case-intro"><div class="section-label">案例成果</div><h2>不同的人，<br /><em>做不同的产品。</em></h2><p>先分析用户群体的真实需求，再匹配合适的 AI 产品和工作流。</p><div class="case-tabs" role="tablist" aria-label="案例分类"><button class="case-tab active" data-case="work" type="button">职场效率</button><button class="case-tab" data-case="content" type="button">内容运营</button><button class="case-tab" data-case="student" type="button">大学生</button><button class="case-tab" data-case="business" type="button">企业团队</button></div></div>
+        <div class="case-card" id="case-card"><div class="case-card-head"><span id="case-number">CASE / 01</span><span id="case-type">从 0 到 1</span></div><div class="case-result"><span class="result-label">结果</span><strong id="case-result">单场直播 4 小时，完成 4 万 GMV</strong></div><div class="case-flow"><div><small>环境</small><strong id="case-context">公司新业务，需要把新赛道 IP 从 0 做起来。</strong></div><span>→</span><div><small>交付</small><strong id="case-delivery">短视频、直播、中控与数据复盘组成一条闭环。</strong></div></div><div class="case-method"><span class="method-label">可迁移的方法</span><p id="case-method">先把目标拆成内容、直播、复盘三段，再让每段都留下下一次可复用的动作。</p></div><div class="case-card-foot"><span id="case-note">真实项目经验 · 已验证</span><a href="mailto:1850943695@qq.com">获取案例方案 ↗</a></div></div>
       </section>
 
     </main>
